@@ -1,4 +1,3 @@
-Want to talk about fourd-starter-kit? 
-
+I usually leave this open...
 [fourd Matrix Talk](https://matrix.to/#/!SHCSMqQGMStSUvFYea:matrix.leudla.net?via=matrix.leudla.net)
 
